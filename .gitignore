@@ -8,7 +8,3 @@ venv/
 # Datasets (large) - keep folder only
 data/*/*
 !data/*/.gitkeep
-
-# Trained model artifacts
-models/*
-!models/.gitkeep

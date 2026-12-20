@@ -1,0 +1,16 @@
+Test accuracy: 0.5889
+
+              precision    recall  f1-score   support
+
+       angry       0.81      0.71      0.76        24
+        calm       0.62      0.62      0.62        24
+     disgust       0.68      0.71      0.69        24
+     fearful       0.65      0.54      0.59        24
+       happy       0.35      0.38      0.36        24
+     neutral       0.38      0.42      0.40        12
+         sad       0.41      0.38      0.39        24
+   surprised       0.72      0.88      0.79        24
+
+    accuracy                           0.59       180
+   macro avg       0.58      0.58      0.58       180
+weighted avg       0.59      0.59      0.59       180
